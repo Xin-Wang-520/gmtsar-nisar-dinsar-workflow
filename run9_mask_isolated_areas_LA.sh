@@ -1,4 +1,13 @@
 #!/usr/bin/env bash
+# =============================================================================
+# Modified by  : Xin Wang
+# Affiliation  : University of Science and Technology of China (USTC)
+# Location     : Hefei, China
+# Email        : xinw11@mail.ustc.edu.cn
+# GitHub       : https://github.com/Xin-Wang-520
+# Uploaded     : 2026-08-02
+# =============================================================================
+
 #
 # Run 9 (optional): manually mask isolated areas from the final
 # ionosphere-corrected LA products produced by run8.
